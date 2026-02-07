@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day 🌹</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 30px 15px;
+}
+
+h1 { font-size: 32px; }
+h2 { font-weight: normal; }
+
+.items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.item {
+  font-size: 48px;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 25px;
+  font-size: 18px;
+  min-height: 60px;
+}
+
+#question, #end {
+  display: none;
+  margin-top: 25px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #ff4d6d;
+  font-size: 16px;
+  margin: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🌹 Happy Rose Day 🌹</h1>
+  <h2>For <b>Tanyaa cutieee pieee</b> 💖</h2>
+
+  <div class="items">
+    <div class="item" onclick="showLine(0)">🌹</div>
+    <div class="item" onclick="showLine(1)">🌹</div>
+    <div class="item" onclick="askLove()">🍦</div>
+    <div class="item" onclick="showLine(2)">🌹</div>
+    <div class="item" onclick="showLine(3)">🌹</div>
+  </div>
+
+  <div class="message" id="msg"></div>
+
+  <div id="question">
+    <p>doo youu lovee me? 🥺💖</p>
+    <button onclick="final()">Yess</button>
+    <button onclick="final()">Ofc</button>
+  </div>
+
+  <div id="end">
+    <p>💕 I will always lovee youuu myy qtii 💕</p>
+    <p>Happiee rose day baccha! 🌹</p>
+    <p><i>— Yourss qtii</i></p>
+  </div>
+</div>
+
+<script>
+var lines = [
+  "Tum ek rose jaise ho — soft, beautiful aur meri life ki sabse pyaari feeling 🌹",
+  "Rose Day pe sirf ek hi khayal aata hai — agar koi sabse khaas hai, toh wo sirf tum ho 💖",
+  "Tumhari ek smile mere saare bure din ache bana deti hai ✨",
+  "Har rose ke saath ek promise — main hamesha tumhara rahunga 🌸"
+];
+
+function showLine(i) {
+  document.getElementById("msg").innerHTML = lines[i];
+}
+
+function askLove() {
+  document.getElementById("msg").innerHTML = "";
+  document.getElementById("question").style.display = "block";
+}
+
+function final() {
+  document.getElementById("question").style.display = "none";
+  document.getElementById("end").style.display = "block";
+}
+</script>
+
+</body>
+</html>
